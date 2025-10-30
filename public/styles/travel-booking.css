@@ -1,0 +1,167 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+body {
+	font-family: Arial, sans-serif;
+	background-color: #2563eb;
+	min-height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 20px;
+}
+
+.container {
+	width: 100%;
+	max-width: 600px;
+}
+
+.content-card {
+	background-color: white;
+	border-radius: 16px;
+	overflow: hidden;
+	box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.hero-section {
+	background-image: url("https://bit.ly/305-vacation");
+	background-size: cover;
+	background-position: center;
+	padding: 80px 40px;
+	text-align: center;
+	position: relative;
+}
+
+.hero-section::before {
+	content: "";
+	position: absolute;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background-color: rgba(0, 0, 0, 0.4);
+}
+
+.hero-section h1 {
+	color: white;
+	font-size: 2.5rem;
+	font-weight: bold;
+	position: relative;
+	z-index: 1;
+	text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.booking-form {
+	padding: 40px;
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	grid-template-areas:
+		"destination destination"
+		"departure travelers"
+		"submit submit";
+	gap: 24px;
+}
+
+.form-group {
+	display: flex;
+	flex-direction: column;
+}
+
+.destination-group {
+	grid-area: destination;
+}
+
+.departure-group {
+	grid-area: departure;
+}
+
+.travelers-group {
+	grid-area: travelers;
+}
+
+.submit-btn {
+	grid-area: submit;
+}
+
+.form-group label {
+	display: block;
+	margin-bottom: 8px;
+	font-weight: 600;
+	color: #333;
+	font-size: 0.95rem;
+}
+
+.form-group input,
+.form-group select {
+	width: 100%;
+	padding: 12px 16px;
+	border: 2px solid #e5e7eb;
+	border-radius: 8px;
+	font-size: 1rem;
+	transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+	outline: none;
+	border-color: #2563eb;
+}
+
+.form-group select {
+	cursor: pointer;
+}
+
+.error-message {
+	display: none;
+	color: red;
+	margin-top: 4px;
+}
+
+.submit-btn {
+	grid-area: submit;
+	max-width: 300px;
+	justify-self: center;
+	width: 100%;
+	padding: 14px;
+	background-color: #2563eb;
+	color: white;
+	border: none;
+	border-radius: 24px;
+	font-size: 1.1rem;
+	font-weight: 600;
+	cursor: pointer;
+	transition: background-color 0.3s;
+	margin-top: 8px;
+}
+
+.submit-btn:hover {
+	background-color: #1d4ed8;
+}
+
+.submit-btn:active {
+	transform: scale(0.98);
+}
+
+.confirmation-content {
+	padding: 60px 40px;
+	text-align: center;
+}
+
+.confirmation-title {
+	color: #2563eb;
+	margin-bottom: 20px;
+	font-size: 2rem;
+}
+
+@media (max-width: 640px) {
+	.hero-section h1 {
+		font-size: 2rem;
+	}
+
+	.booking-form {
+		padding: 30px 20px;
+	}
+}

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Book Your Dreams</title>
+		<link rel="stylesheet" href="/styles/travel-booking.css" />
+		<link rel="icon" type="image/png" href=images/icons8-airplane-16.png>
+	</head>
+	<body>
+		<div class="container">
+			<div class="content-card">
+				<div class="hero-section">
+					<h1>Book Your Dream Vacation</h1>
+				</div>
+
+				<!-- Booking Form -->
+				<form action="/submit-booking" method="POST" class="booking-form">
+					<div class="form-group destination-group">
+						<label for="destination-select">Destination</label>
+						<select id="destination-select" name="destination">
+							<option value="">Choose a destination...</option>
+							<option value="tokyo">Osaka, Japan</option>
+							<option value="new-york">New York, USA</option>
+							<option value="bali">Bali, Indonesia</option>
+							<option value="london">Lijiang, China</option>
+							<option value="dubai">Dubai, UAE</option>
+							<option value="sydney">Perth, Australia</option>
+						</select>
+						<span id="destination-error" class="error-message"></span>
+					</div>
+
+					<div class="form-group departure-group">
+						<label for="departure-date">Departure Date</label>
+						<input
+							type="date"
+							id="departure-date"
+							name="departureDate"
+							required
+						/>
+					</div>
+
+					<div class="form-group travelers-group">
+						<label for="travelers-input">Number of Travelers</label>
+						<input
+							type="number"
+							id="travelers-input"
+							name="travelers"
+							value="0"
+							min="0"
+							max="20"
+							required
+						/>
+						<span id="travelers-error" class="error-message"></span>
+					</div>
+
+					<button type="submit" class="submit-btn">Find my Vacation</button>
+				</form>
+			</div>
+		</div>
+		<script src="/js/travel-booking.js"></script>
+	</body>
+</html>
