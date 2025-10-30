@@ -176,5 +176,15 @@ body {
 
 	.booking-form {
 		padding: 30px 20px;
+		grid-template-columns: 1fr;
+		grid-template-areas:
+			"destination"
+			"departure"
+			"travelers"
+			"submit";
+	}
+
+	.submit-btn {
+		max-width: 100%;
 	}
 }
